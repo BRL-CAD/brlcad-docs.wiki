@@ -1,0 +1,1 @@
+UML Diagram of the Geometry Service Architecture as of 14NOV08 @ 1400

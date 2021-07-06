@@ -1,0 +1,1 @@
+copied from trunk/doc/docbook/specifications/en

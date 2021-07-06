@@ -1,0 +1,1 @@
+Photo holder made from glass, paperboard and plastic.

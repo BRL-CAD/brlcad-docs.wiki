@@ -1,0 +1,1 @@
+This is a screenshoot of the raytraced region of the ebm.

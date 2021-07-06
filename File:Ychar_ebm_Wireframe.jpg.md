@@ -1,0 +1,1 @@
+This is an image of the ebm's wireframe in MGED Graphics Window.

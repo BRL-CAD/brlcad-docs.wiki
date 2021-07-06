@@ -1,0 +1,1 @@
+SGI Cube (tm) rendered with the BRL-CAD Raytracer

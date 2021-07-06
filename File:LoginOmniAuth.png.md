@@ -1,0 +1,1 @@
+Displaying the omniAuth buttons on the login page. fully functional.

@@ -1,0 +1,1 @@
+The cube after going through the simulation for 100 steps.

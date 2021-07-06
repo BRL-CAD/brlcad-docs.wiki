@@ -1,0 +1,1 @@
+A view of mged with the radio drawing commands shown

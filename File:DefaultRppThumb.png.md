@@ -1,0 +1,1 @@
+Thumbnail screen capture of default RPP created and raytraced using MGED

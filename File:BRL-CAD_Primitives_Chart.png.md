@@ -1,0 +1,1 @@
+Grouped chart of all supported BRL-CAD primitives

@@ -1,0 +1,1 @@
+The buttons to delete and go to settings page of the models.
