@@ -1,1 +1,0 @@
-[Category:Design Documents](Category:Design_Documents "wikilink")
