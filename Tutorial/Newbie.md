@@ -11,7 +11,7 @@ draw and model things you find in the world.
 In order to take advantage of this tool, you need to download and
 install it on your computer.
 
-![](BRL-CAD_homepage.PNG "fig:BRL-CAD_homepage.PNG")
+![](img/BRL-CAD_homepage.PNG "fig:BRL-CAD_homepage.PNG")
 ![](Download.PNG "fig:Download.PNG")
 ![](DownloadPage.PNG "fig:DownloadPage.PNG")
 ![](DownloadIt.PNG "fig:DownloadIt.PNG")
