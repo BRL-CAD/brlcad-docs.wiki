@@ -1,6 +1,6 @@
 # Who I am
 
-![Image:Kunigami_profile.png](Kunigami_profile.png "Image:Kunigami_profile.png")
+![](img/Kunigami_profile.png)
 
 My name is Guilherme Kunigami.
 
@@ -42,8 +42,8 @@ portuguese and fixing two bugs.
 # Links
 
 -   Home page: <http://www.loco.ic.unicamp.br/~kunigami>
--   [GSoC Project Proposal](User:Kunigami/GSoc2011/Proposal "wikilink")
--   [GSoC Reports](User:Kunigami/GSoc2011/Reports "wikilink")
--   [OSL Tutorial](User:Kunigami/GSoc2011/OSL_Tutorial "wikilink")
+-   [GSoC Project Proposal](User:Kunigami/GSoc2011/Proposal)
+-   [GSoC Reports](User:Kunigami/GSoc2011/Reports)
+-   [OSL Tutorial](User:Kunigami/GSoc2011/OSL_Tutorial)
 -   [New RT Parameters
-    Proposal](User:Kunigami/GSoc2011/RT_Parameters_Proposal "wikilink")
+    Proposal](User:Kunigami/GSoc2011/RT_Parameters_Proposal)

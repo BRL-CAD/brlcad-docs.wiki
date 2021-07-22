@@ -468,13 +468,13 @@ the screenshots of the raytrace results.
 
 -   m35.g: component (left: implicit + csg, right: brep + csg)
 
-![Image:M35.implicit.png](M35.implicit.png "fig:Image:M35.implicit.png")
-![Image:M35.brep.png](M35.brep.png "fig:Image:M35.brep.png")
+![](img/M35.implicit.png)
+![](img/M35.brep.png)
 
 -   ktank.g: tank (left: implicit + csg, right: brep + csg)
 
-![Image:Ktank.implicit.png](Ktank.implicit.png "fig:Image:Ktank.implicit.png")
-![Image:Ktank.brep.png](Ktank.brep.png "fig:Image:Ktank.brep.png")
+![](img/Ktank.implicit.png)
+![](img/Ktank.brep.png)
 
 -   havoc.g: havoc (the raytrace of brep+csg takes a too long time, so
     the result hasn't been generated yet)
@@ -485,8 +485,8 @@ the screenshots of the raytrace results.
     third: reduced to a 16\*26 map (sorry for the slightly different
     views))
 
-![Image:Dsp implicit.png](Dsp_implicit.png "fig:Image:Dsp implicit.png")
-![Image:Dsp brep.png](Dsp_brep.png "fig:Image:Dsp brep.png") ![Image:Dsp
+![](img/Dsp_implicit.png)
+![](img/Dsp_brep.png) ![Image:Dsp
 reduced.png](Dsp_reduced.png "fig:Image:Dsp reduced.png")
 
 -   Brep form of superell primitives with axes of the same magnitude:
@@ -525,24 +525,24 @@ fixed.png](Superell_3.0_0.2_fixed.png "fig:Image:Superell 3.0 0.2 fixed.png")
 
 ![Image:Cline implicit
 1.png](Cline_implicit_1.png "fig:Image:Cline implicit 1.png")
-![Image:Cline brep 1.png](Cline_brep_1.png "fig:Image:Cline brep 1.png")
+![](img/Cline_brep_1.png)
 ![Image:Cline implicit
 2.png](Cline_implicit_2.png "fig:Image:Cline implicit 2.png")
-![Image:Cline brep 2.png](Cline_brep_2.png "fig:Image:Cline brep 2.png")
+![](img/Cline_brep_2.png)
 
 -   The intersection curve (green) of a sph (red) and an ehy (blue).
 
-![Image:Sph ehy.png](Sph_ehy.png "Image:Sph ehy.png")
+![](img/Sph_ehy.png)
 
 -   The intersection curves (green) of a tgc (red) and an epa (blue).
     (Two segments)
 
-![Image:Tgc epa.png](Tgc_epa.png "Image:Tgc epa.png")
+![](img/Tgc_epa.png)
 
 -   The intersection curve (green) of a plane surface (red) and an ehy
     (blue).
 
-![Image:Planar ehy.png](Planar_ehy.png "Image:Planar ehy.png")
+![](img/Planar_ehy.png)
 
 # Original development timeline
 

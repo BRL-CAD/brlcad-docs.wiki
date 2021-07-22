@@ -86,7 +86,7 @@ much space of the editor, still there will be option to hide this
 toolbar. Qt has a class QStyle that will be used to develop this
 toolbar. ![<File:Custom> designed
 toolbar.png](Custom_designed_toolbar.png "fig:File:Custom designed toolbar.png")
-![<File:With> Console.png](With_Console.png "fig:File:With Console.png")
+![](img/With_Console.png)
 
 **Better Model Colors:-** ALso we can change the color of output window
 from prefrences but options are less .There should be different themes

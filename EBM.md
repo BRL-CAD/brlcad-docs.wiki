@@ -22,7 +22,7 @@ We must write down somewhere the dimensions in pixels of this image
 (e.g., 350x350), as this information will be needed when the *ebm* is
 created in MGED.
 
-![GIMP image of the Y char](Ychar.png "GIMP image of the Y char")
+![](img/Ychar.png)
 
 **The GIMP image**
 
