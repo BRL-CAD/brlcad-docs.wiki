@@ -1,1 +1,0 @@
-Libpg Typical Application Architecture proposed

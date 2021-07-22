@@ -1,1 +1,0 @@
-Screenshot of ProE-BRL running within Pro/ENGINEER

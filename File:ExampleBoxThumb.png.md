@@ -1,1 +1,0 @@
-200 pixel wide thumbnail of generic box screen capture

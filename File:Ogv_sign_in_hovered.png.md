@@ -1,1 +1,0 @@
-OGV Sign In page, when hovered on the model. For the GSOC 2014 proposal.

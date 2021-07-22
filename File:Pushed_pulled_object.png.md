@@ -1,1 +1,0 @@
-This restores the object to original state after push is applied

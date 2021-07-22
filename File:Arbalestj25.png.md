@@ -1,3 +1,0 @@
-## Summary
-
-Display lists, color.

@@ -1,1 +1,0 @@
-BREP Box in the nurb_tests.g that was provided to me by starseeker.

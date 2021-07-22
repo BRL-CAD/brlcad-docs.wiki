@@ -1,1 +1,0 @@
-TGC from the BRL-CAD PDFs (screenshot from Google Books viewing session)

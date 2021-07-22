@@ -1,1 +1,0 @@
-This is a GIMP image of the Y character.

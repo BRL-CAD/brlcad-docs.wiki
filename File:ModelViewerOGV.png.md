@@ -1,1 +1,0 @@
-Screenshot of viewer part of Online Geometry Viewer(OGV)

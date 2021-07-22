@@ -1,1 +1,0 @@
-LibPG Object Architecture (proposed)

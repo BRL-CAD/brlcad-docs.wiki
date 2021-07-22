@@ -1,1 +1,0 @@
-An image showing the description of my GSoC project

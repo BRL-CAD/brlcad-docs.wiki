@@ -1,1 +1,0 @@
-Example hex bolt screenshot

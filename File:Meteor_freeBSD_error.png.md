@@ -1,1 +1,0 @@
-Error while installing meteor on freeBSD 10.1

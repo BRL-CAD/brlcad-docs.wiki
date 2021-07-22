@@ -1,1 +1,0 @@
-BRL-CAD GSoC 2008 Flyer

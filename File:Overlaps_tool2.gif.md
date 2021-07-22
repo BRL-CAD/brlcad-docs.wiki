@@ -1,1 +1,0 @@
-2nd gif showing the progress on the overlaps_tool

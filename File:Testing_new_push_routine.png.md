@@ -1,1 +1,0 @@
-This shows tests of new push command with -x support

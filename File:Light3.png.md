@@ -1,2 +1,0 @@
-Example of three colored light sources over a box. Scene rendered with
-0% ambient illumination. Light fraction is 2.0 for double intensity.

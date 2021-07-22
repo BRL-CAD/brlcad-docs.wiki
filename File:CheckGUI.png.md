@@ -1,1 +1,0 @@
-A mockup of proposed user interface for GSoC 2018

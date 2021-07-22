@@ -1,1 +1,0 @@
-Screenshot of sign up page of Online Geometry Viewer(OGV)

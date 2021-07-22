@@ -1,1 +1,0 @@
-Screenshot of form for model meta in Online Geometry Viewer(OGV)

@@ -1,1 +1,0 @@
-Online Geometry Viewer page, when file is being uploaded.

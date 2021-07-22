@@ -1,1 +1,0 @@
-CSG test scene with the intersection of 2 spheres

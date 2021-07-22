@@ -1,1 +1,0 @@
-screen capture of a generic box primitive
