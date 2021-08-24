@@ -1,5 +1,5 @@
-- [3bhady](User:3bhady)
-- [Abhijit](User/Abhijit)
+- [3bhady](User/User:3bhady)
+- [Abhijit](User/Abhijit.md)
 - [ABSHK](User/ABSHK)
 - [Ahmedsamir](User/Ahmedsamir)
 - [Albertcoder](User/Albertcoder)
