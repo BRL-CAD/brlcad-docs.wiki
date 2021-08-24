@@ -1,6 +1,6 @@
 - [3bhady](User/User:3bhady)
 - [Abhijit](User/Abhijit.md)
-- [ABSHK](User/ABSHK)
+- [ABSHK](wiki/User/ABSHK)
 - [Ahmedsamir](User/Ahmedsamir)
 - [Albertcoder](User/Albertcoder)
 - [Al_Da_Best](User/Al_Da_Best)
